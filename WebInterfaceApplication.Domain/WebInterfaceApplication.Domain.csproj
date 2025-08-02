@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Interfaces\Repositories\Offers\Delete\" />
+    <Folder Include="Interfaces\Repositories\Offers\Update\" />
+    <Folder Include="Interfaces\Repositories\Suppliers\Delete\" />
+    <Folder Include="Interfaces\Repositories\Suppliers\Write\" />
+    <Folder Include="Interfaces\Repositories\Suppliers\Update\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.7" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,1 @@
+﻿dotnet ef migrations add InitialCreate --project WebInterfaceApplication.Infrastructure --startup-project WebInterfaceApplication --output-dir DataAccess/Migrations --context ApplicationDbContext
